@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #141414;
+  color: #fff;
+}
+
+h2 {
+  margin: 1rem;
+}
+
+#map {
+  padding: 1rem;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.card {
+  min-width: 120px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.card img {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.card p {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+}
+
+#recomendacoes {
+  padding: 1rem;
+  background: #222;
+}
